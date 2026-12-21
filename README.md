@@ -46,3 +46,7 @@ End-to-end image classifier with training analytics and live Streamlit inference
   <img height="170" src="https://github-readme-stats.vercel.app/api?username=naimur-naiyimu&show_icons=true&include_all_commits=true&count_private=true&hide_border=true&theme=transparent" alt="GitHub statistics" />
   <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=naimur-naiyimu&layout=compact&hide_border=true&theme=transparent" alt="Top languages" />
 </p>
+
+<p align="center">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=naimur-naiyimu&theme=github-compact&hide_border=true&area=true" alt="GitHub contribution activity graph" />
+</p>
