@@ -1,0 +1,28 @@
+name: Update contribution count
+
+on:
+  schedule:
+    - cron: '17 5 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Fetch contribution total
+        run: python .github/scripts/update_contributions.py
+        env:
+          CONTRIBUTIONS_TOKEN: ${{ secrets.CONTRIBUTIONS_TOKEN }}
+      - name: Commit updated card
+        run: |
+          if ! git diff --quiet -- assets/contributions.svg; then
+            git config user.name github-actions[bot]
+            git config user.email 41898282+github-actions[bot]@users.noreply.github.com
+            git add assets/contributions.svg
+            git commit -m 'Update contribution count card'
+            git push
+          fi
