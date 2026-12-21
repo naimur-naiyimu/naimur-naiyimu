@@ -51,9 +51,10 @@ End-to-end image classifier with training analytics and live Streamlit inference
   <img height="170" src="./assets/contributions.svg" alt="GitHub contributions in the last year" />
 </p>
 
-<p align="center"><em>Contribution total from GitHub GraphQL; refreshed daily.</em></p>
+<p align="center"><em>Auto-refreshes daily after adding the CONTRIBUTIONS_TOKEN repository secret.</em></p>
 
 <p align="center">
   <img src="https://github-readme-activity-graph.vercel.app/graph?username=naimur-naiyimu&theme=github-compact&hide_border=true&area=true" alt="GitHub contribution activity graph" />
 </p>
+
 
