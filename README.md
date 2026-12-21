@@ -43,12 +43,17 @@ End-to-end image classifier with training analytics and live Streamlit inference
 ## GitHub Overview
 
 <p align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=naimur-naiyimu&show_icons=true&include_all_commits=true&count_private=true&hide_border=true&theme=transparent" alt="GitHub statistics" />
+  <img height="170" src="https://github-readme-stats.vercel.app/api?username=naimur-naiyimu&show_icons=true&include_all_commits=true&count_private=true&hide=contribs&hide_border=true&theme=transparent" alt="GitHub statistics" />
   <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=naimur-naiyimu&layout=compact&hide_border=true&theme=transparent" alt="Top languages" />
 </p>
 
-<p align="center"><em>The stats card's &#34;Contributed to (last year)&#34; value counts repositories, not individual contribution events. The graph below shows contribution activity.</em></p>
+<p align="center">
+  <img height="170" src="./assets/contributions.svg" alt="GitHub contributions in the last year" />
+</p>
+
+<p align="center"><em>Contribution total from GitHub GraphQL; refreshed daily.</em></p>
 
 <p align="center">
   <img src="https://github-readme-activity-graph.vercel.app/graph?username=naimur-naiyimu&theme=github-compact&hide_border=true&area=true" alt="GitHub contribution activity graph" />
 </p>
+
