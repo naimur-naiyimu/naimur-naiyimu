@@ -1,8 +1,8 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="320" height="170" viewBox="0 0 320 170" role="img" aria-labelledby="title desc">
-  <title id="title">996 GitHub contributions in the last year</title>
+  <title id="title">1,000 GitHub contributions in the last year</title>
   <desc id="desc">Contribution total from GitHub GraphQL over the last 365 days.</desc>
   <rect x="1" y="1" width="318" height="168" rx="8" fill="#0d1117" stroke="#30363d"/>
   <text x="160" y="46" fill="#8b949e" font-family="Arial, sans-serif" font-size="16" text-anchor="middle">Contributions in the last year</text>
-  <text x="160" y="111" fill="#3fb950" font-family="Arial, sans-serif" font-size="48" font-weight="700" text-anchor="middle">996</text>
+  <text x="160" y="111" fill="#3fb950" font-family="Arial, sans-serif" font-size="48" font-weight="700" text-anchor="middle">1,000</text>
   <text x="160" y="145" fill="#8b949e" font-family="Arial, sans-serif" font-size="13" text-anchor="middle">Live total from GitHub</text>
 </svg>
